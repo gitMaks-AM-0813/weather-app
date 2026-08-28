@@ -1,0 +1,26 @@
+$color-bg-start: #eef1ff;
+$color-bg-end: #f7f8ff;
+$color-card-bg: #ffffff;
+$color-primary: #4c4dff;
+$color-primary-hover: #3838d9;
+$color-text: #1d1e33;
+$color-text-secondary: #6b6f8c;
+
+$radius-lg: 28px;
+$radius-md: 14px;
+
+$shadow-card: 0 30px 60px -20px rgba(30, 33, 77, 0.25);
+
+$font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+$transition-fast: 0.2s ease;
+$transition-medium: 0.35s ease;
+
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: $font-family;
+	color: $color-text;
+	background: linear-gradient(160deg, $color-bg-start 0%, $color-bg-end 100%);
+}

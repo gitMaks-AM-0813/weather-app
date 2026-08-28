@@ -1,0 +1,99 @@
+.header {
+	padding: 48px 24px 24px;
+	text-align: center;
+
+	&__eyebrow {
+		font-size: 13px;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: $color-text-secondary;
+		margin-bottom: 8px;
+	}
+
+	&__title {
+		font-size: 32px;
+		font-weight: 700;
+	}
+}
+
+.main {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.weather-card {
+	width: 100%;
+	max-width: 360px;
+	background: $color-card-bg;
+	border-radius: $radius-lg;
+	box-shadow: $shadow-card;
+	padding: 40px 32px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	text-align: center;
+	transition: transform $transition-medium;
+
+	&:hover {
+		transform: translateY(-4px);
+	}
+
+	&__icon {
+		font-size: 56px;
+		line-height: 1;
+		margin-bottom: 8px;
+	}
+
+	&__city {
+		font-size: 22px;
+		font-weight: 600;
+	}
+
+	&__temperature {
+		font-size: 48px;
+		font-weight: 700;
+		color: $color-primary;
+	}
+
+	&__description {
+		font-size: 16px;
+		color: $color-text-secondary;
+		margin-bottom: 16px;
+	}
+
+	&__button {
+		width: 100%;
+		padding: 14px 24px;
+		border-radius: $radius-md;
+		background: $color-primary;
+		color: #ffffff;
+		font-size: 15px;
+		font-weight: 600;
+		transition:
+			background $transition-fast,
+			transform $transition-fast;
+
+		&:hover {
+			background: $color-primary-hover;
+			transform: translateY(-2px);
+		}
+
+		&:active {
+			transform: translateY(0);
+		}
+	}
+}
+
+@media (max-width: 420px) {
+	.weather-card {
+		padding: 32px 24px;
+
+		&__temperature {
+			font-size: 40px;
+		}
+	}
+}

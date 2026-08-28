@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Weather App</title>
+		<link rel="stylesheet" href="./css/main.css" />
+	</head>
+	<body>
+		<header class="header">
+			<p class="header__eyebrow">Локальний прогноз</p>
+			<h1 class="header__title">Weather App</h1>
+		</header>
+
+		<main class="main">
+			<section class="weather-card">
+				<div class="weather-card__wrapper">
+				<span class="weather-card__icon" data-icon>—</span>
+				<h2 class="weather-card__city" data-city>—</h2>
+				<p class="weather-card__temperature" data-temperature>—</p>
+				<p class="weather-card__description" data-description>—</p>
+				<p class="weather-card__advice" data-advice></p>
+					<p class="weather-card__humidity" data-humidity>—</p>
+					
+				<button class="weather-card__button" type="button" data-refresh-button>
+					Оновити погоду
+				</button>
+				</div>
+			</section>
+		</main>
+
+		<script src="./js/main.js" type="module"></script>
+	</body>
+</html>
